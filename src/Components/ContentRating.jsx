@@ -1,31 +1,31 @@
-
-import React, { Component } from 'react';
+import React,{ Component } from 'react';
 import './ContentRating.css';
 
 class ContentRating extends Component {
   constructor() {
     super();
-    this.state= {
+    this.state = {
       like: 0,
       dislike: 0,
     };
   }
 
+  
   handleLike = () => {
-    this.setState((prevState) =>({
+    this.setState((prevState) => ({
       like: prevState.like + 1,
     }));
   };
- handleDisLike = () => {
-  this.setState((prevState) =>({
+
+  handleDislike = () => {
+    this.setState((prevState) => ({
       dislike: prevState.dislike + 1,
     }));
- };
-
+  };
 
   render() {
     return (
-     <div className="content-rating">
+      <div className="content-rating">
         <p>sss React, a JavaScript library developed by Facebook, has
 revolutionized the landscape of front-end web development
 with its component-based architecture. At its core, React
@@ -59,4 +59,4 @@ create dynamic and interactive user interfaces with easc.</p>
   }
 }
 
-export default ContentRating; 
+export default ContentRating;
